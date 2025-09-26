@@ -1,0 +1,162 @@
+{
+  "v": 10,
+  "name": "primetrade_project",
+  "folders": [],
+  "requests": [
+    {
+      "v": "15",
+      "name": "ragister",
+      "method": "POST",
+      "endpoint": "http://127.0.0.1:8000/api/v1/auth/register/",
+      "params": [],
+      "headers": [],
+      "preRequestScript": "",
+      "testScript": "",
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "body": {
+        "contentType": "application/json",
+        "body": "{\n  \"username\": \"devikatorkade\",\n  \"email\": \"devika@example.com\",\n  \"password\": \"Test@123\",\n  \"role\": \"user\"\n}\n"
+      },
+      "requestVariables": [],
+      "responses": {}
+    },
+    {
+      "v": "15",
+      "name": "check_login_api",
+      "method": "POST",
+      "endpoint": "http://127.0.0.1:8000/api/v1/auth/token/",
+      "params": [],
+      "headers": [],
+      "preRequestScript": "",
+      "testScript": "",
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "body": {
+        "contentType": "application/json",
+        "body": "{\n  \"username\": \"devika\",\n  \"password\": \"devansh\"\n}"
+      },
+      "requestVariables": [],
+      "responses": {}
+    },
+    {
+      "v": "15",
+      "name": "Fetch Tasks for User",
+      "method": "GET",
+      "endpoint": "http://127.0.0.1:8000/api/v1/tasks/",
+      "params": [],
+      "headers": [
+        {
+          "key": "Authorization",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU4NzgyOTY1LCJpYXQiOjE3NTg3ODIwNjUsImp0aSI6IjNlNWIxNTJiM2FhNDRiZmY4ZWVkOTRmMDQzMjEwYzVlIiwidXNlcl9pZCI6IjEifQ.oof0nEhpBnEZHZsIh6nvAEf3ro7uf2GzeNhAWl_soV8",
+          "active": true,
+          "description": ""
+        }
+      ],
+      "preRequestScript": "",
+      "testScript": "",
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "body": {
+        "contentType": "application/json",
+        "body": ""
+      },
+      "requestVariables": [],
+      "responses": {}
+    },
+    {
+      "v": "15",
+      "name": "create_Tasks",
+      "method": "POST",
+      "endpoint": "http://127.0.0.1:8000/api/v1/tasks/",
+      "params": [],
+      "headers": [
+        {
+          "key": "Authorization",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU4ODY5NTIwLCJpYXQiOjE3NTg4Njg2MjAsImp0aSI6ImM4NTJhMjZkNTAxZTQ5ZWE5ZTc0YjQ3YjRjZTAxNjE0IiwidXNlcl9pZCI6IjEifQ.sBr1fNvRULDS_6OB12KvhzWMzD1hs385_ElgHUvsn50",
+          "active": true,
+          "description": ""
+        }
+      ],
+      "preRequestScript": "",
+      "testScript": "",
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "body": {
+        "contentType": "application/json",
+        "body": "{\n  \"title\": \"Completed Assignment\",\n  \"description\": \"Finish backend and frontend  \",\n  \"completed\": false\n}"
+      },
+      "requestVariables": [],
+      "responses": {}
+    },
+    {
+      "v": "15",
+      "name": "update_task",
+      "method": "PUT",
+      "endpoint": "http://127.0.0.1:8000/api/v1/tasks/1/",
+      "params": [],
+      "headers": [
+        {
+          "key": "Authorization",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU4NzgyOTY1LCJpYXQiOjE3NTg3ODIwNjUsImp0aSI6IjNlNWIxNTJiM2FhNDRiZmY4ZWVkOTRmMDQzMjEwYzVlIiwidXNlcl9pZCI6IjEifQ.oof0nEhpBnEZHZsIh6nvAEf3ro7uf2GzeNhAWl_soV8",
+          "active": true,
+          "description": ""
+        }
+      ],
+      "preRequestScript": "",
+      "testScript": "",
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "body": {
+        "contentType": "application/json",
+        "body": "{\n  \"title\": \"Updated Assignment\",\n  \"description\": \"Updated backend work\",\n  \"completed\": true\n}"
+      },
+      "requestVariables": [],
+      "responses": {}
+    },
+    {
+      "v": "15",
+      "name": "delete_task",
+      "method": "DELETE",
+      "endpoint": "http://127.0.0.1:8000/api/v1/tasks/3/",
+      "params": [],
+      "headers": [
+        {
+          "key": "Authorization",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU4Nzg0NjQzLCJpYXQiOjE3NTg3ODM3NDMsImp0aSI6Ijg3YTQxZjdjZjU2YjQ4YjZiNDFhZmQ2Y2M3NWQxMzQ1IiwidXNlcl9pZCI6IjEifQ.Ry4Qi3qT7F2_YMwezSvYBxX-Aw9YC58wPvK0uJvgH0k",
+          "active": true,
+          "description": ""
+        }
+      ],
+      "preRequestScript": "",
+      "testScript": "",
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "body": {
+        "contentType": null,
+        "body": null
+      },
+      "requestVariables": [],
+      "responses": {}
+    }
+  ],
+  "auth": {
+    "authType": "none",
+    "authActive": true
+  },
+  "headers": [],
+  "variables": [],
+  "_ref_id": "coll_mfxynxxy_7a6804df-d347-4360-a078-a61316a77627"
+}
